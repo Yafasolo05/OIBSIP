@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  
+  
+ 
+
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo">
+    <span class="logo-icon">🚗</span>
+    <span>DriveEasy <span class="text-blue">Rentals</span></span>
+  </div>
+
+  
+  <div class="nav-right">
+     <a href="#browse cars" class="nav-link">Fleet</a>
+    <a href="#how it works" class="nav-link">How it Works</a>
+    <a href="#book" class="nav-btn">Book Now</a>
+    
+  </div>
+
+</header>
+    <div class="hero">
+          <span class="badge">FAST | TRANSPARENT | NO HIDDEN FEES</span>
+               <h2>Rent a reliable car in just a few clicks</h2>
+                 <p>Choose from our clean,well-maintained fleet,pick your dates,and hit the road with straightforward daily pricing</p>
+    </div>
+   <nav>
+      <div class="option">
+          <a href="#browse cars" class="button-one">Browse Cars</a><br>
+          <a href="#how it works" class="button-two">How it works</a>
+       </div>
+   </nav>
+            <div id="how it works">
+                <div class="steps-container">
+                    <div class="steps">
+                        <h3>1. Choose Your Car</h3>
+                        <p>Browse our 4 simple vehicle and click "select car".</p>
+    
+                    </div>
+                    <div class="steps">
+                        <h3>2. Pick Dates & Location</h3>
+                         <p>Enter your pickup spot and rental dates to see your exact total intantly.</p>
+                    </div>
+                    <div class="steps">
+                        <h3>3. Drive Away</h3>
+                        <p>Submit your booking request and pick up your keys hassle-free.</p>
+                    </div>
+                </div>
+            </div>
+        
+            <h3><center>Our Fleet</center></h3>
+          <P><center>Select a vehicle below to automatically load it into the booking form.</center></P>
+            
+           <div id="browse cars">
+              <div class="fleet">
+                     <div class="cars">
+                         <span class="condition">Best value</span>
+                            <div class="price">
+                                <p>$30<span class="per-day">/day</span></p>
+                            </div>
+
+                                 <br><br><br><img src="img/sedan-corolla.webp" class="first">
+                                 <p class="car-title">Economy Sedan</p>
+                                 <p class="car-subtitle">Toyota Corolla</p>
+
+                             <div class="features">
+                                 <span class="details">5 seats</span>
+                                 <span class="details">Automatic</span>
+                                 <span class="details">Hybrid/Gas</span>
+                             </div>
+
+                             <button class="selection">
+                                Select Car
+                             </button>
+                     </div>
+                     <div class="cars">
+                         <span class="condition">Most Popular</span>
+                            <div class="price">
+                                <p>$55<span class="per-day">/day</span></p>
+                            </div>
+
+                                 <br><br><br><img src="img/hyundai-tucson.jpg" class="first">
+                                 <p class="car-title">Compact SUV</p>
+                                 <p class="car-subtitle">Hyundai Tucson</p>
+
+                             <div class="features">
+                                 <span class="details">5 seats</span>
+                                 <span class="details">Automatic</span>
+                                 <span class="details">Petrol</span>
+                             </div>
+
+                             <div class="selection">
+                                <span>Select Car</span>
+                             </div>
+                     </div>
+                     <div class="cars">
+                        
+                         <span class="condition">Premium</span>
+                            <div class="price">
+                                <p>$95<span class="per-day">/day</span></p>
+                            </div>
+
+                                 <br><br><br><img src="img/BMW-3-Series.avif" class="first">
+                                 <p class="car-title">Luxury Sedan</p>
+                                 <p class="car-subtitle">BMW 3 series</p>
+
+                             <div class="features">
+                                 <span class="details">5 seats</span>
+                                 <span class="details">Automatic</span>
+                                 <span class="details">Hybrid</span>
+                             </div>
+
+                             <div class="selection">
+                                <span>Select Car</span>
+                             </div>
+                        
+                     </div>
+                     <div class="cars">
+                         <span class="condition">Extra Space</span>
+                            <div class="price">
+                                <p>$75<span class="per-day">/day</span></p>
+                            </div>
+
+                                 <br><br><br><img src="img/chrysler-pacifica.JPG" class="first">
+                                 <p class="car-title">Family Van</p>
+                                 <p class="car-subtitle">Chrysler Pacifica</p>
+
+                             <div class="features">
+                                 <span class="details">7 seats</span>
+                                 <span class="details">Automatic</span>
+                                 <span class="details">Petrol</span>
+                             </div>
+
+                             <div class="selection">
+                                <span>Select Car</span>
+                             </div>
+                     </div>
+             </div>
+           </div>
+           <div class="booking-section" id="book">
+                   <h2>Request a Car</h2>
+               <form class="booking-form">
+                   <label>Your Name  </label>
+                   <input type="text" id="name" placeholder="Enter your full name" required> <br>
+
+                    <label >Select Car  </label>
+                    <select id="car" required>
+                        <option value="toyota">Economy Sedan($30/day)</option>
+                        <option value="suv">Compact SUV($55/day)</option>
+                        <option value="luxury">Luxury Sedan($95/day)</option>
+                        <option value="van">Family Van($75/day)</option>
+                    </select><br>
+
+                    <label>Number of Days</label>
+                    <input type="number" id="days" value="1" min="1" required><br>
+
+                    <button type="submit">Send Request</button>
+              </form>
+            </div>   
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">DriveEasy <span>Rentals</span>
+                <p>Making your journey simple and comfortable.</p>
+            </div>
+
+            <div class="footer-link">
+                <h3>Quick Links</h3>
+               
+                <a href="#browse cars">Our Fleet</a> |
+                <a href="#how it works">How It Works</a> |
+                <a href="#book">Book Now</a>
+            </div>
+        </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 DriveEasy Rentals.All Rights Reserved.</p>
+    </div>
+    </footer> 
+</body>
+</html>
